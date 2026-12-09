@@ -3,6 +3,10 @@ The Intention Repeater Tarot by Thomas Sweet/AnthroHeart (https://intentionrepea
 
 # DivinationAdvancedTool3.html is the ultimate version. 3stars.py just for Astrology.
 
+## Please use ServitorConnect v2, TRIIN and/or WordFinder instead if the answers given by these others seem bad.
+
+December 7-8 2026: Today, I realized if you use the tarot/kabbalah/astrology scripts without asking broad questions like "Is he married?", they can blind you to those possibilities you didn't ask for. And that's disappointing. Hashes wouldn't have disappointed...<br>Therefore, and because accuracy of the traditional divination scripts hasn't been great, I urge people to instead use **ServitorConnect v2**, **TRIIN** and **WordFinder** to ask questions with true answers.
+
 October 16 2026: TAROT4.py has been upgraded with random.org usage.
 
 October 15 2026: Added galgal.py and 2galgal.py. galgal.py has 3 wheels and 2galgal.py has 4 wheels that rotate in 360 degrees to assign kabbalah plus tarot meanings. 2galgal said about itself that it was saturated, and (slightly) too heavy, while galgal.py praised itself as the "golden mean" with Temperance. Both said TAROT3.py wasn't as good as them, though perhaps this is because both galgals were updated to use random.org. Edit: Upgrading tarot3.py with random.org into tarot4.py was recommended.
