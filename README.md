@@ -3,7 +3,7 @@ The Intention Repeater Tarot by Thomas Sweet/AnthroHeart (https://intentionrepea
 
 # DivinationAdvancedTool3.html is the ultimate version. 3stars.py just for Astrology.
 
-## Please use ServitorConnect v2, TRIIN and/or WordFinder instead if the answers given by these others seem bad.
+## Please use ServitorConnect v2, TRIIN and/or WordFinder instead if the answers given by the programs in this repo seem bad.
 
 December 7-8 2026: Today, I realized if you use the tarot/kabbalah/astrology scripts without asking broad questions like "Is he married?", they can blind you to those possibilities you didn't ask for. And that's disappointing. Hashes wouldn't have disappointed...<br>Therefore, and because accuracy of the traditional divination scripts hasn't been great, I urge people to instead use **ServitorConnect v2**, **TRIIN** and **WordFinder** to ask questions with true answers.
 
